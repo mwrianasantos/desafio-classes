@@ -24,7 +24,6 @@ class Heroi {
   }
 }
 
-// Exemplo de uso
 const heroi1 = new Heroi("Arthas", 30, "guerreiro")
 heroi1.atacar()
 
